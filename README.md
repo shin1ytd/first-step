@@ -1,1 +1,1 @@
-# first-step
+# first-stepはじめてのGitHub練習
